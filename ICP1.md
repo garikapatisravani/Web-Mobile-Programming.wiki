@@ -18,9 +18,13 @@ I have created a github acoount and created a public repository, Web-Mobile-Prog
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/RepositoryCreation2.png)
 
+Cloning the repository
+
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic3.png)
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic4.png)
+
+Created 2 (Source and Documentation) directories in local GitHub.
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic5.png)
 
