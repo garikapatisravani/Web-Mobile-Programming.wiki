@@ -70,4 +70,53 @@ In this we have created a public repository, Web-Mobile-Programming. Added the s
 
 Wiki Url: https://github.com/garikapatisravani/Web-Mobile-Programming/wiki/ICP1
 
+**7.Fork any existing repository (Ex: https://github.com/angular/angular)**
+
+I have forked an existing repository mentioned above.
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic13.png)
+
+**8.Create a branch for your repo and make a pull request**
+
+I have created a branch named first_branch.
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic14.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic15.png)
+
+Added a file to first_branch created.
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic16.png)
+
+Making a pull request
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic17.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic18.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic19.png)
+
+**9.Create an issue and describe your pull request**
+
+I have created an issue. Made changes to the file in main branch and made a pull request to merge with first_branch and closed the issue.
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic20.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic21.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic22.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic23.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic24.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic25.png)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic26.png)
+
+**10.Sync both local repositories with the source and documentation folders with the remote repository**
+
+Local repository is up to date with remote repository.
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic27.png)
 
