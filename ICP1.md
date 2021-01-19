@@ -52,4 +52,22 @@ I have created the index.html file and placed it in the source folder.
 
 **5.Write about your repository in README.MD file**
 
+I have written the following in readme file.
+
+This web/mobile programming course has two modules.
+
+First module is about web programming(HTML, CSS, Javascript, Bootstrap, Jquery, Angular, NodeJS, Mongodb will be covered in this module)
+
+Second module is about Mobile Programming(Basic applications of Android, intents, layouts, etc.).
+
+This is our first ICP in web/programming course.
+
+In this we have created a public repository, Web-Mobile-Programming. Added the screenshots of repository creation to the documentation folder. Created an index.html file and placed it in the source folder.
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic12.png)
+
+**6.Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)**
+
+Wiki Url: https://github.com/garikapatisravani/Web-Mobile-Programming/wiki/ICP1
+
 
