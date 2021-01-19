@@ -8,7 +8,7 @@ I am comfortable in using Visual Studio Code, So I have installed this editor.
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Documentation/pic1.png)
 
-**2.Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub  **
+**2.Create a GitHub account. Create a repository in remote GitHub. Clone it to the local machine. Create 2 (Source and Documentation) directories in local GitHub**
 
 I have created a github acoount and created a public repository, Web-Mobile-Programming.
 
