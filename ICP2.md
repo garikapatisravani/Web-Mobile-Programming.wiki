@@ -52,7 +52,7 @@ Name: Sravani Garikapati
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP2/doc/Task2_Output.JPG)
 
-3.As shown in the Image II, create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
+3.As shown in the Image II, create a 'cube-shaped color grid' using HTML div, span elements and CSS elements
 
 •Each color grid should be 70 × 70
 
