@@ -30,6 +30,8 @@ Build the game of rock paper scissors using JavaScript
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP3/doc/pic8.png)
 
+Achieved responsiveness using bootstrap.
+
 **Task2**
 
 RWD Task
@@ -49,4 +51,7 @@ RWD Task
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP3/doc/pic13.png)
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP3/doc/pic14.png)
+
+Achieved responsiveness using bootstrap.
+
 
