@@ -18,19 +18,19 @@
 
 Hovering on Image1
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic4.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic4.png)
 
 Hovering on Image2
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic5.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic5.png)
 
 Hovering on Image3
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic6.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic6.png)
 
 When I dont hover on any image
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic7.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic7.png)
 
 **Task2**
 
@@ -46,18 +46,18 @@ When I dont hover on any image
 
 **Source:**
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic8.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic8.png)
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic9.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic9.png)
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic10.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic10.png)
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic11.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic11.png)
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic12.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic12.png)
 
 **Output:**
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic13.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic13.png)
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic14.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP4/doc/pic14.png)
