@@ -20,7 +20,7 @@ API calls to update and delete books.
 
 HTTP call logs.
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP7/doc/pic9.png)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP7/doc/pic9.JPG)
 
 
 **Output:**
@@ -37,7 +37,7 @@ Book details page
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP7/doc/pic3.png)
 
-Edit page to edit the book details(Endited the published year from 1940 to 1950)
+Edit page to edit the book details(Edited the published year from 1940 to 1950)
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP7/doc/pic4.png)
 
@@ -45,7 +45,7 @@ Book details after updating the book published year.
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP7/doc/pic5.png)
 
-List of books page after deleting the book with ISBN 1247
+List of books page after deleting the book with ISBN 1246
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/ICP7/doc/pic6.png)
 
