@@ -8,11 +8,11 @@
 
 **My Pizza: Pizza ordering app**
 
-**Understand the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements. **
+**Understand the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements.**
 
-**i.The main activity should look as below (make suitable changes for the pizzaordering app!). **
+**i.The main activity should look as below (make suitable changes for the pizzaordering app!).**
 
-**ii.Add two more options for the toppings. **
+**ii.Add two more options for the toppings.**
 
 **iii.Create the 'ORDER' and 'SUMMARY' buttons beside each other.**
 
