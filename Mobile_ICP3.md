@@ -14,23 +14,23 @@
 
 **Source Code:**
 
-Establishing the connection
+**Establishing the connection**
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP3/Doc/pic1.JPG)
 
-Reading from the url connection
+**Reading from the url connection**
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP3/Doc/pic2.JPG)
 
-Parsing the jsonResponse
+**Parsing the jsonResponse**
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP3/Doc/pic3.JPG)
 
-Creating the intent 
+**Creating the intent **
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP3/Doc/pic4.JPG)
 
-Adding internet permission
+**Adding internet permission**
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP3/Doc/pic5.JPG)
 
