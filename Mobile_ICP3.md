@@ -26,7 +26,7 @@
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP3/Doc/pic3.JPG)
 
-**Creating the intent **
+**Creating the intent**
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP3/Doc/pic4.JPG)
 
