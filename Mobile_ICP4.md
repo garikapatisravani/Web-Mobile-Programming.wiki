@@ -2,9 +2,9 @@
 
 **Name: Sravani Garikapati**
 
-**Video link: **
+**Video link:https://youtu.be/Kx00PJ4qzxE**
 
-**1. Google Maps: **
+**1. Google Maps:**
 
 **Modify the LocationActivityclass to display the user's current location with a marker on the map.**
 
@@ -18,11 +18,11 @@
 
 Need to set the permissions
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic9.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic10.JPG)
 
 Code to get the current location of the user
 
-![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic10.JPG)
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic11.JPG)
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic1.JPG)
 
@@ -45,6 +45,9 @@ Saving the image
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic7.JPG)
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic8.JPG)
+
+![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic9.JPG)
+
 
 
 
