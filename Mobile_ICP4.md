@@ -24,6 +24,8 @@ Code to get the current location of the user
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic11.JPG)
 
+Home Page
+
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic1.JPG)
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic2.JPG)
@@ -40,7 +42,11 @@ Saving the image
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic5.JPG)
 
+Recording the audio
+
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic6.JPG)
+
+Storing the text
 
 ![](https://github.com/garikapatisravani/Web-Mobile-Programming/blob/main/Mobile%20ICP4/Mobile_Lesson4/Documentation/pic7.JPG)
 
